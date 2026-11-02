@@ -6,10 +6,13 @@
 ## 👩‍💻 About Me
 
 - 🎓 BSc Computer Science Graduate
-- 🌱 Currently learning MERN Stack Development
-- 💻 Building frontend and full stack projects using React & Node.js
-- 🎨 Interested in Fashion-Tech and AI based applications
-- 🚀 Exploring UI/UX, APIs, and modern web development
+- 💼 Currently working as a Full Stack Developer at NEX IT WORK
+- 💻 Building and deploying full-stack applications using React, Node.js, Express.js & MongoDB
+- ⚙️ Experienced in REST APIs, backend development, authentication, OTP systems, and payment gateway integrations (Razorpay)
+- 🔗 Worked with WhatsApp Meta API, Hostinger, MongoDB Atlas, and Selenium
+- 🤖 Exploring AI Development, AI Agents, and intelligent application development
+- 🎨 Passionate about UI/UX, Fashion-Tech, and AI-powered applications
+- 🚀 Always learning, building, and exploring new technologies
 - 📫 Reach me at: hirapnikita@gmail.com
 
 ---
